@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geometor-catalog"
+dynamic = ["version"]
+authors = [
+  { name = "phi ARCHITECT", email = "github@phiarchitect.com" },
+]
+description = "Canonical fallback registry of shared people, external bibliographic works, and geometric/noetic terms for the GEOMETOR ecosystem."
+readme = "README.rst"
+requires-python = ">=3.13"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["geometor*"]
+namespaces = true
+
+[tool.setuptools.dynamic]
+version = { attr = "geometor.catalog.__version__" }
+
+[project.urls]
+"Homepage" = "https://geometor.github.io/catalog"
+"Repository" = "https://github.com/geometor/catalog"
+"Issues" = "https://github.com/geometor/catalog/issues"
