@@ -1,0 +1,1376 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "catalog",
+    "repo_name": "catalog",
+    "title": "GEOMETOR Catalog",
+    "base_url": "https://geometor.github.io/catalog",
+    "github_url": "https://github.com/geometor/catalog",
+    "emblem": "https://geometor.github.io/catalog/_static/medallion.svg"
+  },
+  "cards": {
+    "glossary/diorismos": {
+      "id": "glossary/diorismos",
+      "docname": "glossary/diorismos",
+      "type": "term",
+      "title": "Diorismos",
+      "url": "https://geometor.github.io/catalog/glossary/diorismos.html",
+      "subtitle": "διορισμός",
+      "description": "In Greek geometric analysis (Euclid, Pappus, Proclus), the exact condition of possibility determining when a construction problem admits a solution, and how many solutions exist.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Diorismos",
+      "facets": {
+        "era": "Classical Antiquity",
+        "native_title": "διορισμός",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "term-diorismos"
+      ]
+    },
+    "glossary/gnomon": {
+      "id": "glossary/gnomon",
+      "docname": "glossary/gnomon",
+      "type": "term",
+      "title": "Gnomon",
+      "url": "https://geometor.github.io/catalog/glossary/gnomon.html",
+      "subtitle": "γνώμων",
+      "description": "Any figure which, when added to or removed from a given figure (such as a parallelogram in Euclid Book II Def. 2), leaves a resulting figure similar to the original.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Gnomon",
+      "facets": {
+        "era": "Classical Antiquity",
+        "native_title": "γνώμων",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "term-gnomon"
+      ]
+    },
+    "glossary/index": {
+      "id": "glossary/index",
+      "docname": "glossary/index",
+      "type": "article",
+      "title": "Shared Glossary",
+      "url": "https://geometor.github.io/catalog/glossary/",
+      "description": "Canonical cross-corpus definitions for core geometric, projective, and noetic concepts.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Shared Glossary",
+      "labels": [
+        "catalog-glossary"
+      ]
+    },
+    "glossary/materia-intelligibilis": {
+      "id": "glossary/materia-intelligibilis",
+      "docname": "glossary/materia-intelligibilis",
+      "type": "term",
+      "title": "Materia Intelligibilis (Intelligible Matter)",
+      "url": "https://geometor.github.io/catalog/glossary/materia-intelligibilis.html",
+      "subtitle": "ὕλη νοητή · materia intelligibilis",
+      "description": "Aristotelian-Thomistic principle of pure continuous extension abstracted from sensible qualities, within which the intellect constructs geometric figures and reads necessary relations.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Materia Intelligibilis (Intelligible Matter)",
+      "facets": {
+        "era": "Noetic Foundations",
+        "native_title": "ὕλη νοητή · materia intelligibilis",
+        "languages": [
+          "Greek",
+          "Latin",
+          "English"
+        ]
+      },
+      "labels": [
+        "term-materia-intelligibilis"
+      ]
+    },
+    "glossary/quadrance": {
+      "id": "glossary/quadrance",
+      "docname": "glossary/quadrance",
+      "type": "term",
+      "title": "Quadrance",
+      "url": "https://geometor.github.io/catalog/glossary/quadrance.html",
+      "description": "In Rational Trigonometry (Wildberger) and GEOMETOR symbolic models, the squared separation Q(A_1, A_2) = (x_2 - x_1)^2 + (y_2 - y_1)^2, replacing transcendental distance with exact algebra.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Quadrance",
+      "facets": {
+        "era": "Rational Trigonometry",
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "term-quadrance"
+      ]
+    },
+    "glossary/spread": {
+      "id": "glossary/spread",
+      "docname": "glossary/spread",
+      "type": "term",
+      "title": "Spread",
+      "url": "https://geometor.github.io/catalog/glossary/spread.html",
+      "description": "In Rational Trigonometry (Wildberger) and GEOMETOR symbolic models, the exact rational measure of separation between two lines (s = \\sin^2\\theta), eliminating transcendental angles.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Spread",
+      "facets": {
+        "era": "Rational Trigonometry",
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "term-spread"
+      ]
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "GEOMETOR Catalog",
+      "url": "https://geometor.github.io/catalog/",
+      "description": "Canonical fallback registry of shared geometers, philosophers, external cited works, and technical terms across the GEOMETOR Digital Scriptorium.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "GEOMETOR Catalog"
+    },
+    "people/archytas": {
+      "id": "people/archytas",
+      "docname": "people/archytas",
+      "type": "person",
+      "title": "Archytas of Tarentum",
+      "url": "https://geometor.github.io/catalog/people/archytas.html",
+      "description": "Pythagorean statesman and geometer who solved the Delian cube-duplication problem via the spatial intersection of a cylinder, cone, and torus and founded mathematical mechanics.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Archytas of Tarentum",
+      "facets": {
+        "death_year": "-347",
+        "death_year_sort": -347,
+        "death_label": "ca. 347 BCE",
+        "lifespan": "ca. 428 – ca. 347 BCE",
+        "era": "Classical Antiquity",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-archytas"
+      ]
+    },
+    "people/beltrami": {
+      "id": "people/beltrami",
+      "docname": "people/beltrami",
+      "type": "person",
+      "title": "Eugenio Beltrami",
+      "url": "https://geometor.github.io/catalog/people/beltrami.html",
+      "description": "Italian differential geometer who constructed the pseudosphere and projective disk models proving the relative consistency of hyperbolic geometry inside Euclidean geometry.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Eugenio Beltrami",
+      "facets": {
+        "death_year": "1900",
+        "death_year_sort": 1900,
+        "death_label": "1900",
+        "lifespan": "1835 – 1900",
+        "era": "Non-Euclidean Geometry",
+        "languages": [
+          "Italian",
+          "French",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-beltrami"
+      ]
+    },
+    "people/boethius": {
+      "id": "people/boethius",
+      "docname": "people/boethius",
+      "type": "person",
+      "title": "Anicius Manlius Severinus Boethius",
+      "url": "https://geometor.github.io/catalog/people/boethius.html",
+      "description": "Roman philosopher and translator whose Latin treatises De Institutione Arithmetica, De Institutione Musica, and De Trinitate transmitted Greek mathematics and Aristotelian logic to the medieval West.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Anicius Manlius Severinus Boethius",
+      "facets": {
+        "death_year": "524",
+        "death_year_sort": 524,
+        "death_label": "524 CE",
+        "lifespan": "ca. 477 – 524 CE",
+        "era": "Late Antiquity",
+        "languages": [
+          "Latin",
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-boethius"
+      ]
+    },
+    "people/bolyai": {
+      "id": "people/bolyai",
+      "docname": "people/bolyai",
+      "type": "person",
+      "title": "János Bolyai",
+      "url": "https://geometor.github.io/catalog/people/bolyai.html",
+      "description": "Hungarian mathematician who independently constructed hyperbolic non-Euclidean geometry in his famous Appendix (1832) demonstrating the independence of Euclid’s Fifth Postulate.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "János Bolyai",
+      "facets": {
+        "death_year": "1860",
+        "death_year_sort": 1860,
+        "death_label": "1860",
+        "lifespan": "1802 – 1860",
+        "era": "Non-Euclidean Geometry",
+        "languages": [
+          "Hungarian",
+          "Latin",
+          "German"
+        ]
+      },
+      "labels": [
+        "person-bolyai"
+      ]
+    },
+    "people/bonitz": {
+      "id": "people/bonitz",
+      "docname": "people/bonitz",
+      "type": "person",
+      "title": "Hermann Bonitz",
+      "url": "https://geometor.github.io/catalog/people/bonitz.html",
+      "description": "German classical philologist and Aristotelian scholar renowned for his Index Aristotelicus (1870) and two-volume critical commentary on Aristotle’s Metaphysics (1848–1849).",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Hermann Bonitz",
+      "facets": {
+        "death_year": "1888",
+        "death_year_sort": 1888,
+        "death_label": "1888",
+        "lifespan": "1814 – 1888",
+        "era": "Modern Scholarship",
+        "languages": [
+          "German",
+          "Greek",
+          "Latin"
+        ]
+      },
+      "labels": [
+        "person-bonitz"
+      ]
+    },
+    "people/brianchon": {
+      "id": "people/brianchon",
+      "docname": "people/brianchon",
+      "type": "person",
+      "title": "Charles Julien Brianchon",
+      "url": "https://geometor.github.io/catalog/people/brianchon.html",
+      "description": "French geometer who discovered the projective dual of Pascal’s Hexagrammum Mysticum for hexagons circumscribed about a conic and co-proved the nine-point circle theorem.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Charles Julien Brianchon",
+      "facets": {
+        "death_year": "1864",
+        "death_year_sort": 1864,
+        "death_label": "1864",
+        "lifespan": "1783 – 1864",
+        "era": "Projective Geometry",
+        "languages": [
+          "French",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-brianchon"
+      ]
+    },
+    "people/cantor": {
+      "id": "people/cantor",
+      "docname": "people/cantor",
+      "type": "person",
+      "title": "Georg Cantor",
+      "url": "https://geometor.github.io/catalog/people/cantor.html",
+      "description": "German mathematician who founded set theory, transfinite cardinal and ordinal arithmetic, and the modern real-line continuum model scrutinized by Hoenen and Russell.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Georg Cantor",
+      "facets": {
+        "death_year": "1918",
+        "death_year_sort": 1918,
+        "death_label": "1918",
+        "lifespan": "1845 – 1918",
+        "era": "Axiomatics & Foundations",
+        "languages": [
+          "German",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-cantor"
+      ]
+    },
+    "people/carnot": {
+      "id": "people/carnot",
+      "docname": "people/carnot",
+      "type": "person",
+      "title": "Lazare Carnot",
+      "url": "https://geometor.github.io/catalog/people/carnot.html",
+      "description": "French mathematician and statesman whose Géométrie de position (1803) and Essai sur la théorie des transversales (1806) systematized signed magnitudes and modern synthetic geometry.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Lazare Carnot",
+      "facets": {
+        "death_year": "1823",
+        "death_year_sort": 1823,
+        "death_label": "1823",
+        "lifespan": "1753 – 1823",
+        "era": "Projective Geometry",
+        "languages": [
+          "French",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-carnot"
+      ]
+    },
+    "people/chasles": {
+      "id": "people/chasles",
+      "docname": "people/chasles",
+      "type": "person",
+      "title": "Michel Chasles",
+      "url": "https://geometor.github.io/catalog/people/chasles.html",
+      "description": "French geometer and historian of mathematics known for Aperçu historique (1837), his reconstruction of Euclid’s Porisms, and the cross-ratio theory of projective transformations.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Michel Chasles",
+      "facets": {
+        "death_year": "1880",
+        "death_year_sort": 1880,
+        "death_label": "1880",
+        "lifespan": "1793 – 1880",
+        "era": "Projective Geometry",
+        "languages": [
+          "French",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-chasles"
+      ]
+    },
+    "people/dedekind": {
+      "id": "people/dedekind",
+      "docname": "people/dedekind",
+      "type": "person",
+      "title": "Richard Dedekind",
+      "url": "https://geometor.github.io/catalog/people/dedekind.html",
+      "description": "German mathematician who formalized irrational numbers via Dedekind cuts and laid the foundations of abstract algebra and arithmetized continuity.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Richard Dedekind",
+      "facets": {
+        "death_year": "1916",
+        "death_year_sort": 1916,
+        "death_label": "1916",
+        "lifespan": "1831 – 1916",
+        "era": "Axiomatics & Foundations",
+        "languages": [
+          "German",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-dedekind"
+      ]
+    },
+    "people/desargues": {
+      "id": "people/desargues",
+      "docname": "people/desargues",
+      "type": "person",
+      "title": "Girard Desargues",
+      "url": "https://geometor.github.io/catalog/people/desargues.html",
+      "description": "French architect and geometer who introduced points and lines at infinity, involution, and Desargues’s perspective-triangle theorem, founding projective geometry.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Girard Desargues",
+      "facets": {
+        "death_year": "1661",
+        "death_year_sort": 1661,
+        "death_label": "1661",
+        "lifespan": "1591 – 1661",
+        "era": "Projective Geometry",
+        "languages": [
+          "French",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-desargues"
+      ]
+    },
+    "people/descartes": {
+      "id": "people/descartes",
+      "docname": "people/descartes",
+      "type": "person",
+      "title": "René Descartes",
+      "url": "https://geometor.github.io/catalog/people/descartes.html",
+      "description": "French philosopher and mathematician whose La Géométrie (1637) unified algebra and Euclidean geometry via coordinate methods and solved the Pappus locus problem.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "René Descartes",
+      "facets": {
+        "death_year": "1650",
+        "death_year_sort": 1650,
+        "death_label": "1650",
+        "lifespan": "1596 – 1650",
+        "era": "Modern Philosophy",
+        "languages": [
+          "French",
+          "Latin",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-descartes"
+      ]
+    },
+    "people/eratosthenes": {
+      "id": "people/eratosthenes",
+      "docname": "people/eratosthenes",
+      "type": "person",
+      "title": "Eratosthenes of Cyrene",
+      "url": "https://geometor.github.io/catalog/people/eratosthenes.html",
+      "description": "Alexandrian polymath and chief librarian who measured the Earth’s circumference geometrically, invented the sieve of primes, and constructed the mesolabe for doubling the cube.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Eratosthenes of Cyrene",
+      "facets": {
+        "death_year": "-194",
+        "death_year_sort": -194,
+        "death_label": "ca. 194 BCE",
+        "lifespan": "ca. 276 – ca. 194 BCE",
+        "era": "Classical Antiquity",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-eratosthenes"
+      ]
+    },
+    "people/eudoxus": {
+      "id": "people/eudoxus",
+      "docname": "people/eudoxus",
+      "type": "person",
+      "title": "Eudoxus of Cnidus",
+      "url": "https://geometor.github.io/catalog/people/eudoxus.html",
+      "description": "Ancient Greek astronomer and geometer who formulated the general theory of proportions preserved in Euclid’s Elements Book V and the method of exhaustion for continuous magnitudes.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Eudoxus of Cnidus",
+      "facets": {
+        "death_year": "-355",
+        "death_year_sort": -355,
+        "death_label": "ca. 355 BCE",
+        "lifespan": "ca. 408 – ca. 355 BCE",
+        "era": "Classical Antiquity",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-eudoxus"
+      ]
+    },
+    "people/eutocius": {
+      "id": "people/eutocius",
+      "docname": "people/eutocius",
+      "type": "person",
+      "title": "Eutocius of Ascalon",
+      "url": "https://geometor.github.io/catalog/people/eutocius.html",
+      "description": "Alexandrian commentator on Archimedes and Apollonius whose scholia preserve classical solutions to cube duplication, angle trisection, and conic constructions.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Eutocius of Ascalon",
+      "facets": {
+        "death_year": "540",
+        "death_year_sort": 540,
+        "death_label": "ca. 540 CE",
+        "lifespan": "ca. 480 – ca. 540 CE",
+        "era": "Late Antiquity",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-eutocius"
+      ]
+    },
+    "people/gauss": {
+      "id": "people/gauss",
+      "docname": "people/gauss",
+      "type": "person",
+      "title": "Carl Friedrich Gauss",
+      "url": "https://geometor.github.io/catalog/people/gauss.html",
+      "description": "German mathematician whose Disquisitiones Arithmeticae (1801) proved the compass-and-straightedge constructibility of the regular 17-gon and whose Theorema Egregium founded intrinsic differential geometry.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Carl Friedrich Gauss",
+      "facets": {
+        "death_year": "1855",
+        "death_year_sort": 1855,
+        "death_label": "1855",
+        "lifespan": "1777 – 1855",
+        "era": "Modern Mathematics",
+        "languages": [
+          "German",
+          "Latin",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-gauss"
+      ]
+    },
+    "people/gergonne": {
+      "id": "people/gergonne",
+      "docname": "people/gergonne",
+      "type": "person",
+      "title": "Joseph Diaz Gergonne",
+      "url": "https://geometor.github.io/catalog/people/gergonne.html",
+      "description": "French geometer and founder of the Annales de Mathématiques who formulated the principle of projective duality and discovered the Gergonne point of a triangle (X(7)).",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Joseph Diaz Gergonne",
+      "facets": {
+        "death_year": "1859",
+        "death_year_sort": 1859,
+        "death_label": "1859",
+        "lifespan": "1771 – 1859",
+        "era": "Projective Geometry",
+        "languages": [
+          "French",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-gergonne"
+      ]
+    },
+    "people/heath": {
+      "id": "people/heath",
+      "docname": "people/heath",
+      "type": "person",
+      "title": "Sir Thomas Little Heath",
+      "url": "https://geometor.github.io/catalog/people/heath.html",
+      "description": "British civil servant and historian of ancient Greek mathematics whose annotated translations of Euclid, Archimedes, Apollonius, Aristarchus, and Diophantus remain foundational references.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Sir Thomas Little Heath",
+      "facets": {
+        "death_year": "1940",
+        "death_year_sort": 1940,
+        "death_label": "1940",
+        "lifespan": "1861 – 1940",
+        "era": "Modern Scholarship",
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
+      "labels": [
+        "person-heath"
+      ]
+    },
+    "people/heiberg": {
+      "id": "people/heiberg",
+      "docname": "people/heiberg",
+      "type": "person",
+      "title": "Johan Ludvig Heiberg",
+      "url": "https://geometor.github.io/catalog/people/heiberg.html",
+      "description": "Danish classical philologist whose critical Greek Teubner editions of Euclid, Archimedes, Apollonius, Heron, and Ptolemy established the modern textual canon of Greek mathematics.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Johan Ludvig Heiberg",
+      "facets": {
+        "death_year": "1928",
+        "death_year_sort": 1928,
+        "death_label": "1928",
+        "lifespan": "1854 – 1928",
+        "era": "Modern Scholarship",
+        "languages": [
+          "Danish",
+          "Greek",
+          "Latin",
+          "German"
+        ]
+      },
+      "labels": [
+        "person-heiberg"
+      ]
+    },
+    "people/helmholtz": {
+      "id": "people/helmholtz",
+      "docname": "people/helmholtz",
+      "type": "person",
+      "title": "Hermann von Helmholtz",
+      "url": "https://geometor.github.io/catalog/people/helmholtz.html",
+      "description": "German physicist and physiologist who investigated the empirical foundations of geometry through free rigid-body mobility, extensively analyzed by Russell and Poincaré.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Hermann von Helmholtz",
+      "facets": {
+        "death_year": "1894",
+        "death_year_sort": 1894,
+        "death_label": "1894",
+        "lifespan": "1821 – 1894",
+        "era": "Axiomatics & Foundations",
+        "languages": [
+          "German",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-helmholtz"
+      ]
+    },
+    "people/index": {
+      "id": "people/index",
+      "docname": "people/index",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/catalog/people/",
+      "description": "Canonical biographical cards for geometers, philosophers, and commentators who do not have a standalone GEOMETOR repository.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "catalog-people"
+      ]
+    },
+    "people/kant": {
+      "id": "people/kant",
+      "docname": "people/kant",
+      "type": "person",
+      "title": "Immanuel Kant",
+      "url": "https://geometor.github.io/catalog/people/kant.html",
+      "description": "German philosopher whose Critique of Pure Reason framed Euclidean geometry as synthetic a priori cognition grounded in the pure form of outer intuition.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Immanuel Kant",
+      "facets": {
+        "death_year": "1804",
+        "death_year_sort": 1804,
+        "death_label": "1804",
+        "lifespan": "1724 – 1804",
+        "era": "Modern Philosophy",
+        "languages": [
+          "German",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-kant"
+      ]
+    },
+    "people/kimberling": {
+      "id": "people/kimberling",
+      "docname": "people/kimberling",
+      "type": "person",
+      "title": "Clark Kimberling",
+      "url": "https://geometor.github.io/catalog/people/kimberling.html",
+      "description": "American mathematician at the University of Evansville and creator of the Encyclopedia of Triangle Centers (ETC), cataloging over 53,000 triangle centers and central lines.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Clark Kimberling",
+      "facets": {
+        "death_label": "b. 1942",
+        "lifespan": "b. 1942",
+        "era": "Contemporary Geometry",
+        "site_url": "https://faculty.evansville.edu/ck6/encyclopedia/ETC.html",
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "person-kimberling"
+      ]
+    },
+    "people/leibniz": {
+      "id": "people/leibniz",
+      "docname": "people/leibniz",
+      "type": "person",
+      "title": "Gottfried Wilhelm Leibniz",
+      "url": "https://geometor.github.io/catalog/people/leibniz.html",
+      "description": "German polymath who co-invented calculus, envisioned analysis situs (geometric characteristic), and investigated definitions, axioms, and the logic of spatial relations.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Gottfried Wilhelm Leibniz",
+      "facets": {
+        "death_year": "1716",
+        "death_year_sort": 1716,
+        "death_label": "1716",
+        "lifespan": "1646 – 1716",
+        "era": "Modern Philosophy",
+        "languages": [
+          "Latin",
+          "French",
+          "German",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-leibniz"
+      ]
+    },
+    "people/lobachevsky": {
+      "id": "people/lobachevsky",
+      "docname": "people/lobachevsky",
+      "type": "person",
+      "title": "Nikolai Ivanovich Lobachevsky",
+      "url": "https://geometor.github.io/catalog/people/lobachevsky.html",
+      "description": "Russian mathematician who first published a complete system of hyperbolic (“imaginary”) geometry (1829–1840), proving consistency without the parallel postulate.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Nikolai Ivanovich Lobachevsky",
+      "facets": {
+        "death_year": "1856",
+        "death_year_sort": 1856,
+        "death_label": "1856",
+        "lifespan": "1792 – 1856",
+        "era": "Non-Euclidean Geometry",
+        "languages": [
+          "Russian",
+          "German",
+          "French"
+        ]
+      },
+      "labels": [
+        "person-lobachevsky"
+      ]
+    },
+    "people/lorentz": {
+      "id": "people/lorentz",
+      "docname": "people/lorentz",
+      "type": "person",
+      "title": "Hendrik Antoon Lorentz",
+      "url": "https://geometor.github.io/catalog/people/lorentz.html",
+      "description": "Dutch Nobel-laureate theoretical physicist at Leiden who mentored Peter Hoenen and formulated the Lorentz transformations underlying special relativity.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Hendrik Antoon Lorentz",
+      "facets": {
+        "death_year": "1928",
+        "death_year_sort": 1928,
+        "death_label": "1928",
+        "lifespan": "1853 – 1928",
+        "era": "Mathematical Physics",
+        "languages": [
+          "Dutch",
+          "German",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-lorentz"
+      ]
+    },
+    "people/menaechmus": {
+      "id": "people/menaechmus",
+      "docname": "people/menaechmus",
+      "type": "person",
+      "title": "Menaechmus",
+      "url": "https://geometor.github.io/catalog/people/menaechmus.html",
+      "description": "Greek geometer of Plato’s Academy credited with discovering the conic sections (parabola, ellipse, hyperbola) in solving the problem of doubling the cube.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Menaechmus",
+      "facets": {
+        "death_year": "-320",
+        "death_year_sort": -320,
+        "death_label": "ca. 320 BCE",
+        "lifespan": "ca. 380 – ca. 320 BCE",
+        "era": "Classical Antiquity",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-menaechmus"
+      ]
+    },
+    "people/newton": {
+      "id": "people/newton",
+      "docname": "people/newton",
+      "type": "person",
+      "title": "Sir Isaac Newton",
+      "url": "https://geometor.github.io/catalog/people/newton.html",
+      "description": "English mathematician and natural philosopher whose Principia (1687) demonstrated celestial mechanics using synthetic Euclidean and Apollonian geometry alongside fluxional analysis.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Sir Isaac Newton",
+      "facets": {
+        "death_year": "1727",
+        "death_year_sort": 1727,
+        "death_label": "1727",
+        "lifespan": "1642 – 1727",
+        "era": "Mathematical Physics",
+        "languages": [
+          "Latin",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-newton"
+      ]
+    },
+    "people/philoponus": {
+      "id": "people/philoponus",
+      "docname": "people/philoponus",
+      "type": "person",
+      "title": "John Philoponus",
+      "url": "https://geometor.github.io/catalog/people/philoponus.html",
+      "description": "Alexandrian Christian philosopher and commentator on Aristotle’s Posterior Analytics, Physics, and De Anima, analyzing mathematical abstraction and three-dimensional extension.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "John Philoponus",
+      "facets": {
+        "death_year": "570",
+        "death_year_sort": 570,
+        "death_label": "ca. 570 CE",
+        "lifespan": "ca. 490 – ca. 570 CE",
+        "era": "Late Antiquity",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-philoponus"
+      ]
+    },
+    "people/poncelet": {
+      "id": "people/poncelet",
+      "docname": "people/poncelet",
+      "type": "person",
+      "title": "Jean-Victor Poncelet",
+      "url": "https://geometor.github.io/catalog/people/poncelet.html",
+      "description": "French geometer and engineer whose Traité des propriétés projectives des figures (1822) established modern projective geometry, the principle of continuity, and pole-polar duality.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Jean-Victor Poncelet",
+      "facets": {
+        "death_year": "1867",
+        "death_year_sort": 1867,
+        "death_label": "1867",
+        "lifespan": "1788 – 1867",
+        "era": "Projective Geometry",
+        "languages": [
+          "French",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-poncelet"
+      ]
+    },
+    "people/pythagoras": {
+      "id": "people/pythagoras",
+      "docname": "people/pythagoras",
+      "type": "person",
+      "title": "Pythagoras of Samos",
+      "url": "https://geometor.github.io/catalog/people/pythagoras.html",
+      "description": "Ionian philosopher and mathematician who founded the Pythagorean school, uniting number, musical harmony, and geometric form into the foundational quadrivium of classical science.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Pythagoras of Samos",
+      "facets": {
+        "death_year": "-495",
+        "death_year_sort": -495,
+        "death_label": "ca. 495 BCE",
+        "lifespan": "ca. 570 – ca. 495 BCE",
+        "era": "Classical Antiquity",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-pythagoras"
+      ]
+    },
+    "people/riemann": {
+      "id": "people/riemann",
+      "docname": "people/riemann",
+      "type": "person",
+      "title": "Bernhard Riemann",
+      "url": "https://geometor.github.io/catalog/people/riemann.html",
+      "description": "German mathematician whose 1854 Habilitationsvortrag introduced curved n-dimensional manifolds and intrinsic metrics, transforming modern geometry and general relativity.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Bernhard Riemann",
+      "facets": {
+        "death_year": "1866",
+        "death_year_sort": 1866,
+        "death_label": "1866",
+        "lifespan": "1826 – 1866",
+        "era": "Axiomatics & Foundations",
+        "languages": [
+          "German",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-riemann"
+      ]
+    },
+    "people/ross": {
+      "id": "people/ross",
+      "docname": "people/ross",
+      "type": "person",
+      "title": "Sir William David Ross",
+      "url": "https://geometor.github.io/catalog/people/ross.html",
+      "description": "Scottish philosopher and Aristotelian editor who produced the standard Oxford critical editions and commentaries on Aristotle’s Metaphysics, Physics, and Prior and Posterior Analytics.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Sir William David Ross",
+      "facets": {
+        "death_year": "1971",
+        "death_year_sort": 1971,
+        "death_label": "1971",
+        "lifespan": "1877 – 1971",
+        "era": "Modern Scholarship",
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
+      "labels": [
+        "person-ross"
+      ]
+    },
+    "people/simplicius": {
+      "id": "people/simplicius",
+      "docname": "people/simplicius",
+      "type": "person",
+      "title": "Simplicius of Cilicia",
+      "url": "https://geometor.github.io/catalog/people/simplicius.html",
+      "description": "Neoplatonic commentator on Aristotle’s Physics and De Caelo whose commentaries preserve Eudemus’s account of Hippocrates’s quadrature of lunes and Zeno’s paradoxes.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Simplicius of Cilicia",
+      "facets": {
+        "death_year": "560",
+        "death_year_sort": 560,
+        "death_label": "ca. 560 CE",
+        "lifespan": "ca. 490 – ca. 560 CE",
+        "era": "Late Antiquity",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-simplicius"
+      ]
+    },
+    "people/stewart": {
+      "id": "people/stewart",
+      "docname": "people/stewart",
+      "type": "person",
+      "title": "Matthew Stewart",
+      "url": "https://geometor.github.io/catalog/people/stewart.html",
+      "description": "Scottish mathematician at Edinburgh known for Stewart’s theorem relating the lengths of a triangle’s sides and any cevian segment, and for reviving ancient geometric analysis.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Matthew Stewart",
+      "facets": {
+        "death_year": "1785",
+        "death_year_sort": 1785,
+        "death_label": "1785",
+        "lifespan": "1717 – 1785",
+        "era": "Modern Mathematics",
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "person-stewart"
+      ]
+    },
+    "people/thabit-ibn-qurra": {
+      "id": "people/thabit-ibn-qurra",
+      "docname": "people/thabit-ibn-qurra",
+      "type": "person",
+      "title": "Thābit ibn Qurra",
+      "url": "https://geometor.github.io/catalog/people/thabit-ibn-qurra.html",
+      "description": "Baghdad mathematician, astronomer, and translator who revised Arabic translations of Euclid and Apollonius, generalized the Pythagorean theorem, and pioneered amicable numbers.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Thābit ibn Qurra",
+      "facets": {
+        "death_year": "901",
+        "death_year_sort": 901,
+        "death_label": "901 CE",
+        "lifespan": "836 – 901 CE",
+        "era": "Medieval & Renaissance",
+        "languages": [
+          "Arabic",
+          "Syriac",
+          "Greek"
+        ]
+      },
+      "labels": [
+        "person-thabit-ibn-qurra"
+      ]
+    },
+    "people/thales": {
+      "id": "people/thales",
+      "docname": "people/thales",
+      "type": "person",
+      "title": "Thales of Miletus",
+      "url": "https://geometor.github.io/catalog/people/thales.html",
+      "description": "Milesian philosopher hailed by Proclus as the first to bring geometry from Egypt to Greece and establish demonstrative theorems on circle diameters, isosceles triangles, and right angles in semicircles.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Thales of Miletus",
+      "facets": {
+        "death_year": "-546",
+        "death_year_sort": -546,
+        "death_label": "ca. 546 BCE",
+        "lifespan": "ca. 624 – ca. 546 BCE",
+        "era": "Classical Antiquity",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-thales"
+      ]
+    },
+    "people/theaetetus": {
+      "id": "people/theaetetus",
+      "docname": "people/theaetetus",
+      "type": "person",
+      "title": "Theaetetus of Athens",
+      "url": "https://geometor.github.io/catalog/people/theaetetus.html",
+      "description": "Athenian mathematician of Plato’s Academy who classified quadratic irrationals (Euclid Book X) and completed the construction of the five regular Platonic solids (Book XIII).",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Theaetetus of Athens",
+      "facets": {
+        "death_year": "-369",
+        "death_year_sort": -369,
+        "death_label": "ca. 369 BCE",
+        "lifespan": "ca. 417 – ca. 369 BCE",
+        "era": "Classical Antiquity",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-theaetetus"
+      ]
+    },
+    "people/zeno": {
+      "id": "people/zeno",
+      "docname": "people/zeno",
+      "type": "person",
+      "title": "Zeno of Elea",
+      "url": "https://geometor.github.io/catalog/people/zeno.html",
+      "description": "Eleatic philosopher whose paradoxes of motion and infinite divisibility (Dichotomy, Achilles, Arrow, Stadium) forced rigorous Aristotelian and modern theories of the continuum.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Zeno of Elea",
+      "facets": {
+        "death_year": "-430",
+        "death_year_sort": -430,
+        "death_label": "ca. 430 BCE",
+        "lifespan": "ca. 495 – ca. 430 BCE",
+        "era": "Classical Antiquity",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "labels": [
+        "person-zeno"
+      ]
+    },
+    "works/bonitz-1848-metaphysica": {
+      "id": "works/bonitz-1848-metaphysica",
+      "docname": "works/bonitz-1848-metaphysica",
+      "type": "reference",
+      "title": "Aristotelis Metaphysica (Commentarius)",
+      "url": "https://geometor.github.io/catalog/works/bonitz-1848-metaphysica.html",
+      "description": "Foundational two-volume critical text and commentary on Aristotle’s Metaphysics, establishing standard philological notes on mathematical ontology and intelligible matter.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Aristotelis Metaphysica (Commentarius)",
+      "facets": {
+        "author": "Hermann Bonitz",
+        "year": "1848",
+        "year_sort": 1848,
+        "year_label": "1848–1849",
+        "year_display": "1848–1849",
+        "era": "Modern Scholarship",
+        "languages": [
+          "Greek",
+          "Latin",
+          "German"
+        ]
+      },
+      "bib": {
+        "publisher": "Adolph Marcus",
+        "place": "Bonn",
+        "citation_key": "bonitz_1848_metaphysica"
+      },
+      "labels": [
+        "cite-bonitz-1848-metaphysica"
+      ]
+    },
+    "works/cantor-1883-mannigfaltigkeitslehre": {
+      "id": "works/cantor-1883-mannigfaltigkeitslehre",
+      "docname": "works/cantor-1883-mannigfaltigkeitslehre",
+      "type": "reference",
+      "title": "Grundlagen einer allgemeinen Mannigfaltigkeitslehre",
+      "url": "https://geometor.github.io/catalog/works/cantor-1883-mannigfaltigkeitslehre.html",
+      "description": "Cantor’s mathematical-philosophical treatise introducing transfinite ordinal numbers and set-theoretic foundations of the continuum, examined in Hoenen and Russell.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Grundlagen einer allgemeinen Mannigfaltigkeitslehre",
+      "facets": {
+        "author": "Georg Cantor",
+        "year": "1883",
+        "year_sort": 1883,
+        "year_display": "1883",
+        "era": "Axiomatics & Foundations",
+        "languages": [
+          "German"
+        ]
+      },
+      "bib": {
+        "publisher": "B. G. Teubner",
+        "place": "Leipzig",
+        "citation_key": "cantor_1883_mannigfaltigkeitslehre"
+      },
+      "labels": [
+        "cite-cantor-1883-mannigfaltigkeitslehre"
+      ]
+    },
+    "works/index": {
+      "id": "works/index",
+      "docname": "works/index",
+      "type": "article",
+      "title": "External Works",
+      "url": "https://geometor.github.io/catalog/works/",
+      "description": "Canonical bibliographic cards for external critical editions, commentaries, and monographs cited across GEOMETOR codices.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "External Works",
+      "labels": [
+        "catalog-works"
+      ]
+    },
+    "works/kimberling-etc": {
+      "id": "works/kimberling-etc",
+      "docname": "works/kimberling-etc",
+      "type": "reference",
+      "title": "Encyclopedia of Triangle Centers (ETC)",
+      "url": "https://geometor.github.io/catalog/works/kimberling-etc.html",
+      "description": "Authoritative online catalog indexing over 53,000 triangle centers (X(1) onward) by trilinear and barycentric coordinates, collinearities, and geometric properties.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Encyclopedia of Triangle Centers (ETC)",
+      "facets": {
+        "author": "Clark Kimberling",
+        "year": "1998",
+        "year_sort": 1998,
+        "year_label": "1998–present",
+        "year_display": "1998–present",
+        "era": "Contemporary Geometry",
+        "site_url": "https://faculty.evansville.edu/ck6/encyclopedia/ETC.html",
+        "languages": [
+          "English"
+        ]
+      },
+      "bib": {
+        "citation_key": "kimberling_etc"
+      },
+      "labels": [
+        "cite-kimberling-etc"
+      ]
+    },
+    "works/poncelet-1822-projectives": {
+      "id": "works/poncelet-1822-projectives",
+      "docname": "works/poncelet-1822-projectives",
+      "type": "reference",
+      "title": "Traité des propriétés projectives des figures",
+      "url": "https://geometor.github.io/catalog/works/poncelet-1822-projectives.html",
+      "description": "Foundational treatise of modern projective geometry establishing central projection, homologous figures, pole-polar duality, and Poncelet’s closure theorem.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Traité des propriétés projectives des figures",
+      "facets": {
+        "author": "Jean-Victor Poncelet",
+        "year": "1822",
+        "year_sort": 1822,
+        "year_display": "1822",
+        "era": "Projective Geometry",
+        "languages": [
+          "French"
+        ]
+      },
+      "bib": {
+        "publisher": "Bachelier",
+        "place": "Paris",
+        "citation_key": "poncelet_1822_projectives"
+      },
+      "labels": [
+        "cite-poncelet-1822"
+      ]
+    },
+    "works/ross-1949-analytics": {
+      "id": "works/ross-1949-analytics",
+      "docname": "works/ross-1949-analytics",
+      "type": "reference",
+      "title": "Aristotle’s Prior and Posterior Analytics",
+      "url": "https://geometor.github.io/catalog/works/ross-1949-analytics.html",
+      "description": "Standard Oxford revised Greek text with introduction and commentary by Sir W. D. Ross governing demonstrative science (episteme), axioms, hypotheses, and postulates.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Aristotle’s Prior and Posterior Analytics",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE",
+        "edition_year": "1949",
+        "era": "Classical Antiquity",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      },
+      "bib": {
+        "editors": "W. D. Ross",
+        "publisher": "Clarendon Press",
+        "place": "Oxford",
+        "citation_key": "ross_1949_analytics"
+      },
+      "labels": [
+        "cite-ross-1949-analytics"
+      ]
+    },
+    "works/waitz-1844-organon": {
+      "id": "works/waitz-1844-organon",
+      "docname": "works/waitz-1844-organon",
+      "type": "reference",
+      "title": "Aristotelis Organon Graece",
+      "url": "https://geometor.github.io/catalog/works/waitz-1844-organon.html",
+      "description": "Two-volume critical Greek edition and Latin philological commentary on Aristotle’s Organon, heavily cited by Peter Hoenen for syllogistic resolution and geometric diagrams.",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/catalog/_static/medallion.svg",
+      "image_alt": "Aristotelis Organon Graece",
+      "facets": {
+        "author": "Theodor Waitz",
+        "year": "1844",
+        "year_sort": 1844,
+        "year_label": "1844–1846",
+        "year_display": "1844–1846",
+        "era": "Modern Scholarship",
+        "languages": [
+          "Greek",
+          "Latin",
+          "German"
+        ]
+      },
+      "bib": {
+        "publisher": "Hahn",
+        "place": "Leipzig",
+        "citation_key": "waitz_1844_organon"
+      },
+      "labels": [
+        "cite-waitz-1844-organon"
+      ]
+    }
+  },
+  "labels": {
+    "term-diorismos": "glossary/diorismos",
+    "term-gnomon": "glossary/gnomon",
+    "catalog-glossary": "glossary/index",
+    "term-materia-intelligibilis": "glossary/materia-intelligibilis",
+    "term-quadrance": "glossary/quadrance",
+    "term-spread": "glossary/spread",
+    "person-archytas": "people/archytas",
+    "person-beltrami": "people/beltrami",
+    "person-boethius": "people/boethius",
+    "person-bolyai": "people/bolyai",
+    "person-bonitz": "people/bonitz",
+    "person-brianchon": "people/brianchon",
+    "person-cantor": "people/cantor",
+    "person-carnot": "people/carnot",
+    "person-chasles": "people/chasles",
+    "person-dedekind": "people/dedekind",
+    "person-desargues": "people/desargues",
+    "person-descartes": "people/descartes",
+    "person-eratosthenes": "people/eratosthenes",
+    "person-eudoxus": "people/eudoxus",
+    "person-eutocius": "people/eutocius",
+    "person-gauss": "people/gauss",
+    "person-gergonne": "people/gergonne",
+    "person-heath": "people/heath",
+    "person-heiberg": "people/heiberg",
+    "person-helmholtz": "people/helmholtz",
+    "catalog-people": "people/index",
+    "person-kant": "people/kant",
+    "person-kimberling": "people/kimberling",
+    "person-leibniz": "people/leibniz",
+    "person-lobachevsky": "people/lobachevsky",
+    "person-lorentz": "people/lorentz",
+    "person-menaechmus": "people/menaechmus",
+    "person-newton": "people/newton",
+    "person-philoponus": "people/philoponus",
+    "person-poncelet": "people/poncelet",
+    "person-pythagoras": "people/pythagoras",
+    "person-riemann": "people/riemann",
+    "person-ross": "people/ross",
+    "person-simplicius": "people/simplicius",
+    "person-stewart": "people/stewart",
+    "person-thabit-ibn-qurra": "people/thabit-ibn-qurra",
+    "person-thales": "people/thales",
+    "person-theaetetus": "people/theaetetus",
+    "person-zeno": "people/zeno",
+    "cite-bonitz-1848-metaphysica": "works/bonitz-1848-metaphysica",
+    "cite-cantor-1883-mannigfaltigkeitslehre": "works/cantor-1883-mannigfaltigkeitslehre",
+    "catalog-works": "works/index",
+    "cite-kimberling-etc": "works/kimberling-etc",
+    "cite-poncelet-1822": "works/poncelet-1822-projectives",
+    "cite-ross-1949-analytics": "works/ross-1949-analytics",
+    "cite-waitz-1844-organon": "works/waitz-1844-organon"
+  }
+}
