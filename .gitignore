@@ -7,3 +7,4 @@ docs/
 dist/
 build/
 *.egg-info/
+docsrc/_static/social/*.png.sha
